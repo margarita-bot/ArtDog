@@ -1,0 +1,28 @@
+.main-info {
+    background: var(--color-button-text);
+    border-radius: 16px;
+    padding: 25px 25px;
+}
+.main-info__title {
+    color: var(--color-main-text);
+}
+.main-info__field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+.main-info__name__base {
+    margin: 0 0 6px 0;
+    font-size: 13px;
+    color: var(--color-man-text);
+}
+.main-info__select {
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    background: var(--color-button-text);
+    box-sizing: border-box;
+}

@@ -1,0 +1,20 @@
+.shopping-cart__button{
+    border: none;
+    border-radius: 10px;
+    padding: 10px 160px;
+    margin: 20px;
+    background: var(--color-ativ-button);
+    color: var(--color-button-text);
+    font-size: 18px;
+    
+}
+.shopping-cart__detail{
+    display: flex;
+    overflow-y: auto;
+    align-items: start;
+    height: 100%;
+}
+.shopping-cart__detail__order{
+    margin-right: auto;
+    
+}

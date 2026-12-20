@@ -1,0 +1,6 @@
+.related-product__card-block{
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+}

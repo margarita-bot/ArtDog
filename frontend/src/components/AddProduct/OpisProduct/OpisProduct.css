@@ -1,0 +1,32 @@
+.opis-block {
+    background: var(--color-button-text);
+    border-radius: 16px;
+    padding: 24px 28px;
+    box-shadow: 0 2px 10px rgba(81, 77, 136, 0.04);
+}
+.opis-block__opis-text{
+    margin: 0 0 6px 0;
+    font-size: 13px;
+    color: var(--color-man-text);
+}
+.opis-block__full-opis__text{
+    margin: 0 0 6px 0;
+    font-size: 13px;
+    color: var(--color-man-text);
+}
+.opis-block__input{
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+}
+.opis-block__textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: var(--color-main-text);
+    background: var(--color-button-text);
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+    resize: vertical;
+}

@@ -1,0 +1,32 @@
+.news__cart {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.news__cart__img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.news__cart__date {
+    color: gray;
+    font-size: 13px;
+}
+
+.news__cart__title {
+    margin: 5px 0;
+}
+
+.news__cart__text {
+    flex-grow: 1;
+}
+
+.news__cart__button {
+    cursor: pointer;
+}

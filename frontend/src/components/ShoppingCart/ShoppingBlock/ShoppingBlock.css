@@ -1,0 +1,5 @@
+.shopping-block{
+    width: 500px;
+    height: 300px;
+    background-color: var(--color-button-text);
+}

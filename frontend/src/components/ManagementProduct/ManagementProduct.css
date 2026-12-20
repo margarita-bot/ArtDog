@@ -1,0 +1,25 @@
+.management-product {
+    height: 100%;
+    background: var(--color-fon);
+    padding: 25px 30px 45px;
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 24px;
+    align-items: start;
+    box-sizing: border-box;
+}
+.management-product__header {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+.management-product__subtitle {
+    margin: 0;
+    font-size: 13px;
+    color: var(--color-small-text);
+}

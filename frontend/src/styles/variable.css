@@ -1,0 +1,17 @@
+:root{
+    /* цвета фона */
+    --color-fon: #F7F6FF;
+    --coror-fytter: #A8B5EA;
+    --color-activ-block: #DDE0FF;
+
+    /* цвет текста */
+    --color-main-text: #514D88;
+    --color-small-text: #797591;
+    --color-button-text: #FFFFFF;
+    --color-man-text: #8580C2;
+
+    /* кнопки */
+    --color-ativ-button: #514D88;
+    --color-border: #85849e;
+    --font-main: 'Inter', sans-serif;
+}

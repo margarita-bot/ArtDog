@@ -1,0 +1,63 @@
+.header{
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    background-image: url('../src/assets/hedder.svg');
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    aspect-ratio: 1440 / 235;
+}
+.header__title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 50px;
+}
+.header__title__heading{
+    margin: 0;
+    font-size: 42px;
+}
+.header__catolog{
+    margin: 10px;
+    color: var(--color-small-text);
+}
+.header__title__slogan {
+    margin: 5px 0 0;
+    font-size: 16px;
+}
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right: 50px;
+}
+.header__catolog {
+    text-decoration: none;
+}
+.header__akk{
+    margin: 10px;
+    width: 24px;
+    height: 24px;
+}
+.header__karzina{
+    margin: 10px;
+    width: 24px;
+    height: 24px;
+}
+.header__profile__akk{
+    display: flex;
+}
+.header__welcome{
+    margin: 10px;
+}
+.header__guest{
+    display: flex;
+}
+.header__login-button{
+    margin: 10px;
+}
+.header__admin-button{
+    margin: 10px;
+}

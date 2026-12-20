@@ -1,0 +1,64 @@
+.foto {
+    background: var(--color-button-text);
+    border-radius: 16px;
+    padding: 25px 25px;
+}
+.foto__title {
+    font-size: 18px;
+    color: var(--color-main-text);
+}
+.foto__add {
+    border: 2px var(--color-border);
+    border-radius: 12px;
+    background: var(--color-fon);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+.foto__add:hover {
+    border-color: var(--color-ativ-button);
+    background: var(--color-activ-block);
+}
+.foto__input {
+    display: none;
+}
+.foto__placeholder {
+    text-align: center;
+    color: var(--color-small-text);
+}
+.foto__icon {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--color-activ-block);
+    color: var(--color-main-text);
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.foto__add_path {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-main-text);
+}
+.foto__preview {
+    max-height: 180px;
+    max-width: 100%;
+    border-radius: 8px;
+    object-fit: contain;
+}
+.foto__default {
+    margin-top: 12px;
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-main-text);
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: var(--font-main);
+    cursor: pointer;
+}

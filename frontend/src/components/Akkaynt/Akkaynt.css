@@ -1,0 +1,58 @@
+.akkaynt-overlay {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(133, 132, 158, 0.45);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.akkaynt {
+    position: relative;
+    width: 350px;
+    padding: 30px;
+    background: var(--color-button-text);
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(1, 1, 1, 0);
+    text-align: center;
+}
+.akkaynt h2 {
+    margin: 0 0 20px;
+    color: var(--color-main-text);
+    font-size: 22px;
+}
+.akkaynt__close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    border: none;
+    background: none;
+    color: var(--color-small-text);
+    font-size: 24px;
+    cursor: pointer;
+}
+.akkaynt__info {
+    margin-bottom: 25px;
+    color: var(--color-small-text);
+    text-align: left;
+    font-size: 16px;
+}
+.akkaynt__info p {
+    margin: 10px 0;
+}
+.akkaynt__logout {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--color-main-text);
+    color: var(--color-button-text);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.akkaynt__logout:hover {
+    background: var(--color-main-text);
+}

@@ -1,0 +1,120 @@
+.update {
+    background: var(--color-button-text);
+    border-radius: 16px;
+    padding: 20px 25px;
+    border: 1px solid #e6e4f5;
+    display: grid;
+    gap: 15px;
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+.update__title {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.update__title__label {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-main-text);
+}
+.update__name{
+    grid-column: 1 / -1;
+}
+.update__manufacturer{
+    grid-column: 1 / -1;
+}
+.update__opis{
+    grid-column: 1 / -1;
+}
+.update__full-opis{
+    grid-column: 1 / -1;
+}
+.update__foto {
+    grid-column: 1 / -1;
+}
+.update__prise {
+    grid-column: 1;
+}
+.update__categori {
+    grid-column: 1;
+}
+.update__input{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    background: var(--color-button-text);
+    outline: none;
+    box-sizing: border-box;
+}
+.update__textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    background: var(--color-button-text);
+    outline: none;
+    box-sizing: border-box;
+}
+.update__textarea {
+    resize: vertical;
+    line-height: 1.4;
+}
+.update__box {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.update__foto__preview {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid #e6e4f5;
+    border-radius: 10px;
+    padding: 10px;
+    background: var(--color-fon);
+}
+.update__foto__img {
+    width: 84px;
+    height: 84px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: var(--color-button-text);
+}
+.update__button {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+.update__button__update{
+    padding: 11px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+.update__button__delete {
+    padding: 11px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+.update__button__update {
+    background: var(--color-ativ-button);
+    color: var(--color-button-text);
+}
+.update__button__delete {
+    background: var(--color-man-text);
+    color: var(--color-button-text);
+}

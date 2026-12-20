@@ -1,0 +1,32 @@
+.add-news {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 28px 20px 50px;
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    background: var(--color-fon);
+    box-sizing: border-box;
+
+    max-height: calc(100vh - 80px); /* подберите отступ под ваш футер/шапку */
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Аккуратный скроллбар */
+.add-news::-webkit-scrollbar {
+    width: 6px;
+}
+
+.add-news::-webkit-scrollbar-track {
+    background: var(--color-fon);
+    border-radius: 3px;
+}
+
+.add-news::-webkit-scrollbar-thumb {
+    background: var(--color-man-text);
+    border-radius: 3px;
+}
+
+.add-news::-webkit-scrollbar-thumb:hover {
+    background: var(--color-main-text);
+}

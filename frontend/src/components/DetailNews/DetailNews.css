@@ -1,0 +1,112 @@
+.news-detail {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 28px 20px 50px;
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    background: var(--color-fon);
+    box-sizing: border-box;
+}
+
+/* Шапка новости */
+.news-detail__header {
+    margin-bottom: 16px;
+}
+
+.news-detail__title {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--color-main-text);
+}
+
+.news-detail__date {
+    margin: 0;
+    font-size: 12px;
+    color: var(--color-small-text);
+}
+
+/* Главное фото */
+.news-detail__hero {
+    width: 100%;
+    height: 380px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    background: var(--color-activ-block);
+}
+
+.news-detail__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Двухколоночная сетка */
+.news-detail__content {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+/* Текстовая часть */
+.news-detail__main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.news-detail__subtitle {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-main-text);
+}
+
+.news-detail__text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--color-small-text);
+}
+
+/* Правая колонка с цитатами друг под другом */
+.news-detail__sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-detail__quotes {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.news-detail__quote {
+    margin: 0;
+    padding: 18px 22px;
+    background: var(--color-activ-block);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-sizing: border-box;
+}
+
+.news-detail__quote-number {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--color-man-text);
+    letter-spacing: 0.5px;
+}
+
+.news-detail__quote-text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    font-weight: 500;
+    color: var(--color-main-text);
+}

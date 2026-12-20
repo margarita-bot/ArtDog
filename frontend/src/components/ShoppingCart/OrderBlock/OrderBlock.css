@@ -1,0 +1,8 @@
+.order-block{
+    width: 100px;
+    height: 300px;
+    background-color: var(--coror-fytter);
+}
+.order-block__title{
+    color: var(--color-main-text);
+}

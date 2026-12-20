@@ -1,0 +1,45 @@
+.add {
+    font-family: var(--font-main);
+    color: var(--color-main-text);
+    background-color: var(--color-fon);
+    overflow-y: auto;
+}
+.add__block__button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    background: var(--color-ativ-button);
+    color: var(--color-button-text);
+    font-size: 18px;
+}
+
+.add__block__title {
+    font-size: 28px;
+    color: var(--color-main-text);
+}
+.add__block__subtitle {
+    font-size: 14px;
+    color: var(--color-small-text);
+}
+.add__create {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.add__create-button {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+.add__create-button__save {
+    background: var(--color-ativ-button);
+    color: var(--color-button-text);
+    border: none;
+}
+.add__create-button__close {
+    background: var(--color-button-text);
+    color: var(--color-main-text);
+    border: 1px solid var(--color-border);
+}
