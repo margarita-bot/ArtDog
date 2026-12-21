@@ -1,57 +1,49 @@
 .filter-sidebar {
-    width: 280px;
+    max-width: 280px;
     padding: 20px;
     background-color: var(--coror-fytter);
     border-radius: 10px;
 }
-
 .filter-sidebar__title {
     margin: 0 0 20px;
     font-size: 22px;
-    color: white;
+    color: var(--color-button-text);
 }
-
 .filter-section {
     display: flex;
     flex-direction: column;
     gap: 10px;
     margin-bottom: 20px;
 }
-
 .filter-section__title {
     margin: 0;
     font-size: 16px;
     font-weight: 700;
-    color: white;
+    color: var(--color-button-text);
 }
-
 .filter-section__select {
     width: 100%;
     padding: 10px;
     border: none;
     border-radius: 5px;
-    background-color: white;
+    background-color: var(--color-button-text);
     font-size: 14px;
     cursor: pointer;
 }
-
 .filter-price {
     display: flex;
     align-items: center;
     gap: 8px;
 }
-
 .filter-price input {
     width: 50%;
-    min-width: 0;
     padding: 10px;
     border: none;
     border-radius: 5px;
     font-size: 14px;
 }
-
 .filter-price span {
-    color: white;
+    color: var(--color-button-text);
 }
 .filter-reset{
     border: none;

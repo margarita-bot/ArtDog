@@ -30,7 +30,6 @@ function CharacterProduct({product, updateProduct}){
                 <div className="character__block__colors">
                     <p className="character__block__param">Количество цветов</p>
                     <input
-                        type="number"
                         className="character__input"
                         value={product.colors_count}
                         onChange={e => updateProduct("colors_count", e.target.value)}/>

@@ -12,7 +12,6 @@
     color: var(--color-button-text);
     font-size: 18px;
 }
-
 .add__block__title {
     font-size: 28px;
     color: var(--color-main-text);
@@ -26,7 +25,6 @@
     flex-direction: column;
     gap: 20px;
 }
-
 .add__create-button {
     display: flex;
     justify-content: flex-end;

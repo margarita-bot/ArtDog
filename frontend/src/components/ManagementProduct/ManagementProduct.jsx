@@ -6,7 +6,7 @@ import { useState } from "react"
 
 function ManagementProduct(){
     const [selectedProduct, setSelectedProduct] = useState(null)
-    const [refreshKey, setRefreshKey] = useState(0)
+    const [setRefreshKey] = useState(0)
     function handleProductDeleted(){
         setSelectedProduct(null)
         setRefreshKey(prev => prev + 1)

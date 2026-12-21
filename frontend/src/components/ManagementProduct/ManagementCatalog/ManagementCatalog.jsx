@@ -4,7 +4,6 @@ import { useEffect, useState } from "react"
 
 function ManagementCatalog({onSelectProduct, selectedId}){
     const [products, setProducts] = useState([])
-
     useEffect(() => {
         fetch("http://localhost:8081/products.php")
             .then(response => response.json())

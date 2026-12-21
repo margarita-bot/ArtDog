@@ -2,7 +2,7 @@
     background: var(--color-button-text);
     border-radius: 16px;
     padding: 20px 25px;
-    border: 1px solid #e6e4f5;
+    border: 1px solid var(--color-activ-block);
     display: grid;
     gap: 15px;
     box-sizing: border-box;
@@ -44,7 +44,6 @@
     grid-column: 1;
 }
 .update__input{
-    width: 100%;
     padding: 10px 12px;
     border: 1px solid var(--color-border);
     border-radius: 8px;
@@ -56,7 +55,6 @@
     box-sizing: border-box;
 }
 .update__textarea {
-    width: 100%;
     padding: 10px 12px;
     border: 1px solid var(--color-border);
     border-radius: 8px;
@@ -81,7 +79,7 @@
     display: flex;
     align-items: center;
     gap: 14px;
-    border: 1px solid #e6e4f5;
+    border: 1px solid var(--color-activ-block);
     border-radius: 10px;
     padding: 10px;
     background: var(--color-fon);

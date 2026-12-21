@@ -10,10 +10,8 @@ function AddNews() {
                     Поделись вдохновением и новостями магазина.
                 </p>
             </div>
-
             <AddDetail />
         </div>
-    );
+    )
 }
-
-export default AddNews;
+export default AddNews

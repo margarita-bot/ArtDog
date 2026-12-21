@@ -1,27 +1,19 @@
 import "./BayErrorCard.css";
 
 function BayErrorCard({ isOpen, onClose }) {
-    if (!isOpen) return null;
+    if (!isOpen) return null
 
     return (
         <div className="modal-overlay" onClick={onClose}>
             <div className="modal" onClick={(e) => e.stopPropagation()}>
-                <h3 className="modal__title">
-                    Покупка недоступна
-                </h3>
-
-                <p className="modal__text">
-                    Зайдите в аккаунт, чтобы совершать покупки.
-                </p>
-
+                <h3 className="modal__title">Покупка недоступна</h3>
+                <p className="modal__text">Зайдите в аккаунт, чтобы совершать покупки.</p>
+                <img className="modal__foto" src="../src/assets/shopingDog.png" />
                 <div className="modal__actions">
-                    <button 
-                        className="modal__btn modal__btn--confirm"
-                        onClick={onClose}>Понятно</button>
+                    <button className="modal__btn modal__btn--confirm" onClick={onClose}>Понятно</button>
                 </div>
             </div>
         </div>
-    );
+    )
 }
-
-export default BayErrorCard;
+export default BayErrorCard

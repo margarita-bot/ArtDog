@@ -8,9 +8,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
     http_response_code(200);
     exit();
 }
-
 require_once __DIR__ . '/index.php';
-
 try {
     if ($_SERVER['REQUEST_METHOD'] !== 'PUT') {
         http_response_code(405);
@@ -77,7 +75,6 @@ try {
         'colors_count' => $colors_count !== '' ? $colors_count : null,
         'id' => $id
     ]);
-
     if ($stmt->rowCount() === 0) {
         $check = $pdo->prepare(
             "SELECT id FROM artshop.product WHERE id = :id"

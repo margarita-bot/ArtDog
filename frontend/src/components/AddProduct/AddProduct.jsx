@@ -81,34 +81,22 @@ function AddProduct(){
     return(
         <div className="add">
             <div className="add__block">
-                <Link to="/">
-                    <button className="add__block__button">
-                        ← На главную
-                    </button>
-                </Link>
-                <h3 className="add__block__title">
-                    Добавить товар
-                </h3>
+                <Link to="/"><button className="add__block__button">← На главную</button></Link>
+                <h3 className="add__block__title">Добавить товар</h3>
                 <p className="add__block__subtitle">
                     Добавь новый материал в каталог магазина.
                     Обязательные поля отмечены звёздочкой.
                 </p>
             </div>
-
             <div className="add__create">
                 <MainInfoProduct
                     product={product}
                     updateProduct={updateProduct}
                     manufacturers={manufacturers}
                     categories={categories}/>
-                <OpisProduct
-                    product={product}
-                    updateProduct={updateProduct}/>
-                <CharacterProduct
-                    product={product}
-                    updateProduct={updateProduct}/>
-                <FotoProduct
-                    setPhoto={setPhoto}/>
+                <OpisProduct product={product} updateProduct={updateProduct}/>
+                <CharacterProduct product={product} updateProduct={updateProduct}/>
+                <FotoProduct setPhoto={setPhoto}/>
             </div>
             <div className="add__create-button">
                 <button className="add__create-button__close" onClick={createProduct}>Создать</button>

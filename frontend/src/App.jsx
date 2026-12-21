@@ -1,5 +1,4 @@
 import './App.css'
-import Banner from './components/Banner/Banner'
 import Catalog from './components/Catalog/Catalog'
 import Filters from './components/Filters/Filters'
 import Futter from './components/Futter/Futter'

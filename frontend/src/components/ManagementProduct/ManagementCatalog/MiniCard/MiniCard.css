@@ -11,14 +11,6 @@
     color: var(--color-main-text);
     margin: 5px;
 }
-.mini-card:hover {
-    background: var(--color-fon);
-    border-color: var(--color-border);
-}
-.mini-card--active {
-    background: var(--color-activ-block);
-    border-color: var(--color-man-text);
-}
 .mini-card__foto {
     grid-column: 1;
     grid-row: 1 / 3;

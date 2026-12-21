@@ -1,4 +1,3 @@
-
 import "./MiniCard.css"
 
 function MiniCard({product, onClick, selected}){
@@ -14,5 +13,4 @@ function MiniCard({product, onClick, selected}){
         </div>
     )
 }
-
 export default MiniCard

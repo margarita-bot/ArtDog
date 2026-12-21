@@ -33,7 +33,6 @@ function FotoProduct({setPhoto}){
             </div>
             <button
                 className="foto__default"
-                type="button"
                 onClick={() => {
                     setPhoto(null)
                     setPreview(null)

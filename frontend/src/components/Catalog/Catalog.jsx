@@ -2,7 +2,6 @@ import "./Catalog.css"
 import Card from "../ProductCard/Card";
 
 function Catalog({ isAuth, products }) {
-
     return (
         <div className="catalog">
             <h2 className="catalog__title">Каталог</h2>
@@ -12,11 +11,10 @@ function Catalog({ isAuth, products }) {
                     <Card
                         key={product.id}
                         product={product}
-                        isAuth={isAuth}
-                    />
+                        isAuth={isAuth}/>
                 ))}
             </div>
         </div>
-    );
+    )
 }
-export default Catalog;
+export default Catalog

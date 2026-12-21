@@ -66,6 +66,12 @@ function UpdateProduct({product, onUpdated, onDeleted}){
             if(!data.success){
                 throw new Error(data.error || "Не удалось обновить товар")
             }
+            setForm({})
+            setPreview(null)
+
+            if(fileInputRef.current){
+                fileInputRef.current.value = ""
+            }
             onUpdated()
         })
         .catch(error => {
@@ -103,9 +109,7 @@ function UpdateProduct({product, onUpdated, onDeleted}){
     
     return(
         <div className="update">
-            <div className="update__title">
-                <h2 className="update__title__label"> Редактирование товара</h2>
-            </div>
+            <div className="update__title"><h2 className="update__title__label"> Редактирование товара</h2></div>
             <div className="update__name">
                 <p>Название товара*</p>
                 <input value={form.name || ""}onChange={e => updateField("name", e.target.value)}/>
@@ -122,12 +126,10 @@ function UpdateProduct({product, onUpdated, onDeleted}){
                     ))}
                 </select>
             </div>
-
             <div className="update__prise">
-                <p>Цена, ₽*</p>
+                <p>Цена*</p>
                 <input type="number" value={form.price || ""} onChange={e => updateField("price", e.target.value)}/>
             </div>
-
             <div className="update__categori">
                 <p>Категория*</p>
                 <select value={form.category_id || ""} onChange={e => updateField("category_id", e.target.value)}>
@@ -176,15 +178,12 @@ function UpdateProduct({product, onUpdated, onDeleted}){
         </div>
         <div className="update__button">
             <button className="update__button__update" onClick={handleUpdate} disabled={!product}> Обновить </button>
-            <button className="update__button__delete" onClick={() => setShowDeleteModal(true)}disabled={!product}>
-                Удалить
-            </button>
+            <button className="update__button__delete" onClick={() => setShowDeleteModal(true)}disabled={!product}>Удалить</button>
         </div>
         <DeleteProduct
             product={showDeleteModal ? product : null}
             onCancel={handleCancelDelete}
-            onConfirm={handleDelete}
-        />
+            onConfirm={handleDelete}/>
         </div>
     )
 }

@@ -5,31 +5,26 @@
     box-shadow: 0 2px 10px rgba(81, 77, 136, 0.05);
     box-sizing: border-box;
 }
-
 .add-detail__title {
     margin: 0 0 22px 0;
     font-size: 17px;
     font-weight: 700;
     color: var(--color-main-text);
 }
-
 .add-detail__field {
     display: flex;
     flex-direction: column;
     margin-bottom: 20px;
 }
-
 .add-detail__field--date {
-    max-width: 380px;
+    /* max-width: 380px; */
 }
-
 .add-detail__label {
     margin: 0 0 6px 0;
     font-size: 13px;
     font-weight: 600;
     color: var(--color-man-text);
 }
-
 .add-detail__input,
 .add-detail__textarea {
     width: 100%;
@@ -40,22 +35,17 @@
     font-family: var(--font-main);
     color: var(--color-main-text);
     background: var(--color-button-text);
-    outline: none;
     box-sizing: border-box;
-    transition: border-color 0.2s;
 }
-
 .add-detail__textarea {
     resize: vertical;
     line-height: 1.5;
 }
-
 .add-detail__hint {
     margin: 6px 0 0 0;
     font-size: 11px;
     color: var(--color-small-text);
 }
-
 .add-detail__hint--top {
     margin: 0 0 10px 0;
 }
@@ -69,23 +59,19 @@
     align-items: center;
     cursor: pointer;
     padding: 16px;
-    transition: border-color 0.2s, background 0.2s;
     box-sizing: border-box;
 }
-
 .add-detail__file {
     display: none;
 }
-
 .add-detail__upload-content {
     text-align: center;
 }
-
 .add-detail__upload-icon {
     display: inline-flex;
     width: 32px;
     height: 32px;
-    border-radius: 50%;
+    border-radius: 20%;
     background: var(--color-activ-block);
     color: var(--color-main-text);
     align-items: center;
@@ -93,35 +79,29 @@
     font-size: 18px;
     margin-bottom: 8px;
 }
-
 .add-detail__upload-text {
     margin: 0 0 4px 0;
     font-size: 13px;
     font-weight: 600;
     color: var(--color-main-text);
 }
-
 .add-detail__upload-sub {
     margin: 0;
     font-size: 11px;
     color: var(--color-man-text);
 }
-
 .add-detail__preview {
     max-height: 200px;
     max-width: 100%;
     border-radius: 8px;
     object-fit: contain;
 }
-
-/* Кнопки внизу */
 .add-detail__actions {
     display: flex;
     justify-content: flex-end;
     gap: 12px;
     margin-top: 24px;
 }
-
 .add-detail__btn {
     padding: 12px 24px;
     border-radius: 10px;
@@ -129,7 +109,6 @@
     font-weight: 600;
     font-family: var(--font-main);
     cursor: pointer;
-    transition: opacity 0.2s, background 0.2s;
 }
 
 .add-detail__btn--publish {
@@ -137,17 +116,8 @@
     color: var(--color-button-text);
     border: none;
 }
-
-.add-detail__btn--publish:hover {
-    opacity: 0.9;
-}
-
 .add-detail__btn--cancel {
     background: var(--color-button-text);
     color: var(--color-main-text);
     border: 1px solid var(--color-border);
-}
-
-.add-detail__btn--cancel:hover {
-    background: var(--color-activ-block);
 }

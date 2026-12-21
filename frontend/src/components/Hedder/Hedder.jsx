@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Akkaynt from "../Akkaynt/Akkaynt";
 
 function Hedder({ isAuth, user, onLogout }){
-    const [isProfileOpen, setIsProfileOpen] = useState(false);
+    const [isProfileOpen, setIsProfileOpen] = useState(false)
 
     return(
         <header className="header">
@@ -28,7 +28,6 @@ function Hedder({ isAuth, user, onLogout }){
                         <p className="header__welcome">
                         Рады видеть вас снова, {user.login}!
                         </p>
-
                         <a 
                         type="button" 
                         className="header__akk" 
@@ -57,5 +56,4 @@ function Hedder({ isAuth, user, onLogout }){
     </header>
     )
 }
-
 export default Hedder

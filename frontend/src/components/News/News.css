@@ -4,13 +4,11 @@
     flex-direction: column;
     overflow: hidden;
 }
-
 .news__list {
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
     padding: 30px;
-
     flex: 1;
     min-height: 0;
     overflow-y: auto;

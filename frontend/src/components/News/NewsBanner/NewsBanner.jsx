@@ -11,12 +11,10 @@ function NewsBanner() {
                     Свежие идеи — чтобы захотелось достать кисти и начать.
                 </p>
             </div>
-
-            <p className="news-banner__button" type="button">
+            <p className="news-banner__button">
                 Творить каждый день
             </p>
         </section>
-    );
+    )
 }
-
-export default NewsBanner;
+export default NewsBanner

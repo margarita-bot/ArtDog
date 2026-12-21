@@ -18,16 +18,13 @@ function MainInfoProduct({product, updateProduct, manufacturers, categories}){
                     onChange={e => updateProduct("manufacturer_id", e.target.value)}>
                     <option value="">Выберите производителя</option>
                     {manufacturers.map(item => (
-                        <option key={item.id} value={item.id}>
-                            {item.name}
-                        </option>
+                        <option key={item.id} value={item.id}>{item.name}</option>
                     ))}
                 </select>
             </div>
             <div className="main-info__price">
                 <p className="main-info__name__base">Цена*</p>
                 <input
-                    type="number"
                     value={product.price}
                     onChange={e => updateProduct("price", e.target.value)}/>
             </div>
@@ -39,9 +36,7 @@ function MainInfoProduct({product, updateProduct, manufacturers, categories}){
                     onChange={e => updateProduct("category_id", e.target.value)}>
                     <option value="">Выберите категорию</option>
                     {categories.map(item => (
-                        <option key={item.id} value={item.id}>
-                            {item.name}
-                        </option>
+                        <option key={item.id} value={item.id}>{item.name}</option>
                     ))}
                 </select>
             </div>

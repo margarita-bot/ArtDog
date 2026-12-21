@@ -3,65 +3,45 @@
     justify-content: space-between;
     align-items: center;
     gap: 24px;
-
     background: var(--color-activ-block);
     border-radius: 20px;
     padding: 28px 36px;
-
     font-family: var(--font-main);
     color: var(--color-main-text);
     box-sizing: border-box;
-    width: 100%;
 }
-
 .news-banner__info {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 }
-
 .news-banner__label {
     margin: 0 0 10px 0;
     font-size: 10px;
     font-weight: 600;
-    letter-spacing: 0.4px;
     text-transform: uppercase;
     color: var(--color-man-text);
 }
-
 .news-banner__title {
     margin: 0 0 10px 0;
     font-size: 30px;
     font-weight: 700;
-    line-height: 1.15;
     color: var(--color-main-text);
 }
-
 .news-banner__desc {
-    margin: 0;
     font-size: 14px;
-    line-height: 1.45;
     color: var(--color-small-text);
 }
-
 .news-banner__button {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    flex-shrink: 0;
-
     background: var(--color-button-text);
     color: var(--color-main-text);
     border: none;
     border-radius: 16px;
     padding: 14px 22px;
-
     font-family: var(--font-main);
     font-size: 13px;
     font-weight: 600;
-}
-
-.news-banner__arrow {
-    font-size: 14px;
-    line-height: 1;
 }
